@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+videos/
+audios/
+cuts/
+output/
+*.mp3
+*.zip
